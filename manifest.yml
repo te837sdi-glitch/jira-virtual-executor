@@ -1,11 +1,4 @@
 modules:
-  jira:issuePanel:
-    - key: hello-world-hello-world-panel
-      resource: main
-      resolver:
-        function: resolver
-      title: hello-world
-      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
   jira:globalPage:
     - key: hello-world-global-page
       resource: main
