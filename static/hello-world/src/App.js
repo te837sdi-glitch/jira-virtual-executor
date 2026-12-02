@@ -276,8 +276,8 @@ function IssueCard({ issue, extensionType, copyState, onCopyKey }) {
   const statusLabel = issue.statusLoading
     ? 'Завантаження...'
     : issue.statusError
-    ? 'Недоступно'
-    : issue.status || '—';
+      ? 'Недоступно'
+      : issue.status || '—';
 
   return (
     <div style={styles.card}>
@@ -361,15 +361,15 @@ function App() {
 
   const activeIssue = contextIssue
     ? {
-        key: contextIssue.key,
-        summary: contextIssue.summary,
-        type: contextIssue.type,
-        status: contextStatus,
-        statusLoading: contextStatusLoading,
-        statusError: contextStatusError,
-      }
+      key: contextIssue.key,
+      summary: contextIssue.summary,
+      type: contextIssue.type,
+      status: contextStatus,
+      statusLoading: contextStatusLoading,
+      statusError: contextStatusError,
+    }
     : selectedIssue
-    ? {
+      ? {
         key: selectedIssue.key,
         summary: selectedIssue.summary,
         type: selectedIssue.type,
@@ -377,7 +377,7 @@ function App() {
         statusLoading: false,
         statusError: false,
       }
-    : null;
+      : null;
 
   const activeIssueKey = activeIssue ? activeIssue.key : null;
 
